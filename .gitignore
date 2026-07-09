@@ -1,0 +1,17 @@
+venv/
+
+__pycache__/
+
+*.pyc
+
+Weather/
+
+static/uploads/
+
+.ipynb_checkpoints/
+
+mobilenet_weather.keras
+
+best_mobilenet.keras
+
+.env
